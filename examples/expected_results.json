@@ -1,0 +1,15 @@
+{
+  "width": 512,
+  "height": 512,
+  "crack_pixels": 21892,
+  "background_pixels": 240252,
+  "topological_paras_dict": {
+    "Nfn": 22,
+    "Ncn": 6,
+    "Nef": 11.0,
+    "Nbf": 17.0,
+    "Nbf_Nef": 1.5454545454545454,
+    "CL": 1.0909090909090908,
+    "CbfCC": 2.0
+  }
+}

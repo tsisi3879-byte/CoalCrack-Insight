@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+/result/quick_test/
+/result/crack_parameter_analysis/
+
+events.out.tfevents.*
